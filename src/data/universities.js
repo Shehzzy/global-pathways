@@ -1,0 +1,28 @@
+/**
+ * Sample university records, shaped like an API response.
+ *
+ * IMPORTANT: `verifiedPartner` is false for every record. Only set it to true
+ * for institutions where Global Pathways holds a signed, current
+ * representation agreement. Every other university is shown as a general
+ * recommendation and is labelled as such in the UI.
+ *
+ * Logos are generated monograms (no official logos are used).
+ */
+export const universities = [
+  { id: 'manchester', name: 'University of Manchester', country: 'United Kingdom', city: 'Manchester', website: 'https://www.manchester.ac.uk', programs: ['Business', 'Computer Science', 'Engineering'], subjects: ['Business', 'Computer Science', 'Engineering'], levels: ["Bachelor's", "Master's", 'PhD'], modes: ['On campus'], verifiedPartner: false },
+  { id: 'edinburgh', name: 'University of Edinburgh', country: 'United Kingdom', city: 'Edinburgh', website: 'https://www.ed.ac.uk', programs: ['Informatics', 'Medicine', 'Social Sciences'], subjects: ['Computer Science', 'Medicine', 'Social Sciences'], levels: ["Bachelor's", "Master's", 'PhD'], modes: ['On campus', 'Online'], verifiedPartner: false },
+  { id: 'kcl', name: 'King’s College London', country: 'United Kingdom', city: 'London', website: 'https://www.kcl.ac.uk', programs: ['Law', 'Medicine', 'International Relations'], subjects: ['Social Sciences', 'Medicine'], levels: ["Bachelor's", "Master's", 'PhD'], modes: ['On campus'], verifiedPartner: false },
+  { id: 'asu', name: 'Arizona State University', country: 'United States', city: 'Tempe, AZ', website: 'https://www.asu.edu', programs: ['Engineering', 'Business', 'Data Science'], subjects: ['Engineering', 'Business', 'Computer Science'], levels: ["Bachelor's", "Master's", 'PhD'], modes: ['On campus', 'Online'], verifiedPartner: false },
+  { id: 'purdue', name: 'Purdue University', country: 'United States', city: 'West Lafayette, IN', website: 'https://www.purdue.edu', programs: ['Aerospace Engineering', 'Computer Science', 'Agriculture'], subjects: ['Engineering', 'Computer Science'], levels: ["Bachelor's", "Master's", 'PhD'], modes: ['On campus', 'Online'], verifiedPartner: false },
+  { id: 'toronto', name: 'University of Toronto', country: 'Canada', city: 'Toronto', website: 'https://www.utoronto.ca', programs: ['Computer Science', 'Engineering', 'Life Sciences'], subjects: ['Computer Science', 'Engineering', 'Medicine'], levels: ["Bachelor's", "Master's", 'PhD'], modes: ['On campus'], verifiedPartner: false },
+  { id: 'ubc', name: 'University of British Columbia', country: 'Canada', city: 'Vancouver', website: 'https://www.ubc.ca', programs: ['Forestry', 'Business', 'Engineering'], subjects: ['Business', 'Engineering', 'Arts'], levels: ["Bachelor's", "Master's", 'PhD'], modes: ['On campus'], verifiedPartner: false },
+  { id: 'melbourne', name: 'University of Melbourne', country: 'Australia', city: 'Melbourne', website: 'https://www.unimelb.edu.au', programs: ['Business Analytics', 'Engineering', 'Education'], subjects: ['Business', 'Engineering', 'Social Sciences'], levels: ["Bachelor's", "Master's", 'PhD'], modes: ['On campus'], verifiedPartner: false },
+  { id: 'monash', name: 'Monash University', country: 'Australia', city: 'Melbourne', website: 'https://www.monash.edu', programs: ['Pharmacy', 'IT', 'Engineering'], subjects: ['Medicine', 'Computer Science', 'Engineering'], levels: ['Diploma', "Bachelor's", "Master's", 'PhD'], modes: ['On campus', 'Online'], verifiedPartner: false },
+  { id: 'tum', name: 'Technical University of Munich', country: 'Germany', city: 'Munich', website: 'https://www.tum.de/en/', programs: ['Mechanical Engineering', 'Informatics', 'Management'], subjects: ['Engineering', 'Computer Science', 'Business'], levels: ["Bachelor's", "Master's", 'PhD'], modes: ['On campus'], verifiedPartner: false },
+  { id: 'rwth', name: 'RWTH Aachen University', country: 'Germany', city: 'Aachen', website: 'https://www.rwth-aachen.de', programs: ['Electrical Engineering', 'Data Science', 'Physics'], subjects: ['Engineering', 'Computer Science'], levels: ["Bachelor's", "Master's", 'PhD'], modes: ['On campus'], verifiedPartner: false },
+  { id: 'sciencespo', name: 'Sciences Po', country: 'France', city: 'Paris', website: 'https://www.sciencespo.fr/en/', programs: ['International Relations', 'Public Policy', 'Economics'], subjects: ['Social Sciences'], levels: ["Bachelor's", "Master's", 'PhD'], modes: ['On campus'], verifiedPartner: false },
+  { id: 'polimi', name: 'Politecnico di Milano', country: 'Italy', city: 'Milan', website: 'https://www.polimi.it/en', programs: ['Architecture', 'Design', 'Engineering'], subjects: ['Engineering', 'Arts'], levels: ["Bachelor's", "Master's", 'PhD'], modes: ['On campus'], verifiedPartner: false },
+  { id: 'taylors', name: 'Taylor’s University', country: 'Malaysia', city: 'Subang Jaya', website: 'https://university.taylors.edu.my', programs: ['Hospitality', 'Business', 'Computing'], subjects: ['Business', 'Computer Science'], levels: ['Diploma', "Bachelor's", "Master's"], modes: ['On campus'], verifiedPartner: false },
+  { id: 'tcd', name: 'Trinity College Dublin', country: 'Ireland', city: 'Dublin', website: 'https://www.tcd.ie', programs: ['Computer Science', 'Law', 'Business'], subjects: ['Computer Science', 'Social Sciences', 'Business'], levels: ["Bachelor's", "Master's", 'PhD'], modes: ['On campus'], verifiedPartner: false },
+  { id: 'auckland', name: 'University of Auckland', country: 'New Zealand', city: 'Auckland', website: 'https://www.auckland.ac.nz', programs: ['Engineering', 'Environmental Science', 'Medicine'], subjects: ['Engineering', 'Medicine'], levels: ["Bachelor's", "Master's", 'PhD'], modes: ['On campus'], verifiedPartner: false },
+];
